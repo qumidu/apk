@@ -1,13 +1,61 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Download File</title>
-  </head>
-  <body style="text-align: center; margin-top: 100px; font-family: sans-serif">
-    <h2>Download File</h2>
 
-    <a href="./check-app-release-1.2.8.apk" download>
-      <button style="padding: 15px 30px; font-size: 18px">Download Now</button>
-    </a>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: #f4f8fc;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 320px;
+      }
+
+      h2 {
+        margin-bottom: 25px;
+        color: #2c5d9b;
+      }
+
+      .btn {
+        display: block;
+        width: 100%;
+        padding: 14px;
+        margin: 12px 0;
+        background: #d9ecff;
+        color: #1f4e79;
+        text-decoration: none;
+        border: 1px solid #a8c8e8;
+        border-radius: 8px;
+        font-size: 18px;
+        box-sizing: border-box;
+        transition: 0.2s;
+      }
+
+      .btn:hover {
+        background: #c5e2ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Download File</h2>
+
+      <a class="btn" href="./check-app-release-1.2.8.apk" download>Fi-Checkin</a>
+
+      <a class="btn" href="./1.0.9-14-release.apk" download>FiMar Salon</a>
+
+      <a class="btn" href="./1.0.0_1_release.apk" download>Salon Tech</a>
+    </div>
   </body>
 </html>
